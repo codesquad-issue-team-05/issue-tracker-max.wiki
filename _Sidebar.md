@@ -2,7 +2,7 @@
 - [기능 데모](httphttp://43.202.134.94/)
 
 # Introduce
-- [프로젝트 소개(https://github.com/codesquad-issue-team-05/issue-tracker-max/wiki/Issue-Tracker)
+- [프로젝트 소개](https://github.com/codesquad-issue-team-05/issue-tracker-max/wiki/Issue-Tracker)
 
 # API
 
