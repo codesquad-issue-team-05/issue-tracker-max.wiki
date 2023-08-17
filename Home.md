@@ -110,8 +110,8 @@ fe/feature/#이슈번호
 
 ### Commit Convention
 
-Prefix with Issue #
-Ex: `#1 feat: add new feature`
+Prefix with Issue #        
+Ex: #1 feat: add new feature
 
 > `feat` 기능 구현
 
