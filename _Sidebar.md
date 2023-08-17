@@ -7,7 +7,7 @@
 
 
 # Database
-- [ERD Diagram](https://github.com/todo-team-01/todo-max/wiki/ERD)
+- [ERD Diagram](https://github.com/codesquad-issue-team-05/issue-tracker-max/wiki/ERD)
 - [DDL](https://github.com/todo-team-01/todo-max/wiki/DDL)
 
 
