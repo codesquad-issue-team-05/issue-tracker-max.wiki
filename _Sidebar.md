@@ -5,7 +5,7 @@
 - [프로젝트 소개](https://github.com/codesquad-issue-team-05/issue-tracker-max/wiki/Issue-Tracker)
 
 # API
-
+- [API 명세서](https://www.notion.so/f2602218f1e44aa6b19ca11c3eca731d?v=425f498f74564dd597de8aaaa758eb08)
 
 
 # Database
