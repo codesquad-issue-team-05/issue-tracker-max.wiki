@@ -1,4 +1,3 @@
-# Issue Tracker
 ## Members
 
 <table>
