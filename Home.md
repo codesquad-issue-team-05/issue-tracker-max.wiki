@@ -133,5 +133,4 @@ Ex: #1 feat: add new feature
 
 ex) #이슈번호 feat: issue 로그인 구현
 
-#### GitHub Projects
 
