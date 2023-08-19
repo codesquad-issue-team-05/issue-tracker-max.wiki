@@ -14,4 +14,5 @@
 
 
 # 기술 회고
+- [be 기술회고](https://github.com/codesquad-issue-team-05/issue-tracker-max/wiki/%5Bbe%5D%EA%B8%B0%EC%88%A0%ED%9A%8C%EA%B3%A0)
 
